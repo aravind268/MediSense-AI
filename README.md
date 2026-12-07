@@ -20,6 +20,22 @@ Users can upload text-based PDF laboratory reports, review extracted report info
 - **Privacy-focused design:** Keep API credentials on the backend and restrict report access to the owning user.
 - **Medical safety:** Educational disclaimers and explicit consent before AI analysis.
 
+## Application Screenshots
+
+The following screenshots demonstrate the main features of MediSense AI.
+
+| Dashboard | Upload Report |
+|---|---|
+| ![Dashboard](docs/screenshots/01-dashboard.png) | ![Upload Report](docs/screenshots/02-upload-report.png) |
+
+| Analysis Results | Report History |
+|---|---|
+| ![Analysis Results](docs/screenshots/03-analysis-results.png) | ![Report History](docs/screenshots/04-report-history.png) |
+
+| Telugu Language Support | Settings |
+|---|---|
+| ![Telugu Language Support](docs/screenshots/05-language-support.png) | ![Settings](docs/screenshots/06-settings.png) |
+
 ## Technology Stack
 
 | Layer | Technologies |
